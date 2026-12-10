@@ -8,16 +8,35 @@
 </head>
 <body>
     <header> 
-         <div id= "logo">
+         <div id="logo">
+            <a href="#"> 
             <img src="./IMAGES/logo.png" alt="logo">
+            </a>
          </div>
+         
          <nav id="les-formations"> 
-        <a href = "#">Les formations</a>
+              <ul>
+                <li><a href="#">Les formations</a></li>
+              </ul>
          </nav>
-         <div class="header-buttons"> 
+
+
+        <div class="search-box"> 
+           <form class="search-bar" action="#" method="get"> 
+           <input type="search" placeholder="Rechercher" aria-label="Rechercher">
+        <button type="submit" aria-label="Cliquez sur cette loupe pour lancer la recherche">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+             <circle cx="11" cy="11" r="8"></circle>
+             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+        </button>
+        </form>
+        </div>
+         
+        <div class="header-buttons"> 
            <button id="btn-connexion" type="button">Connexion</button>
            <button id="btn-inscription" type="button">Inscription</button>
-        </div>"
+        </div>
     </header>  
 
     <main>
