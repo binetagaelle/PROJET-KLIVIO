@@ -25,13 +25,71 @@ header img {
     border-radius : 5px;
     padding-bottom : 5px;
     padding : 5px 20px;
+    border : none;
 
 } 
-
 #btn-inscription {
    height : 30px;
    background-image: linear-gradient(to right, #44DD8A, #15B7E2); 
    border-radius : 5px;
    padding-bottom : 5px;
    padding : 5px 20px;
-}  
+   border : none;
+} 
+ #btn-ensavoirplus {
+    width : 140px;
+    height : 25px;
+    font-size : 10px;
+    background-image : rgba(255, 255, 255, 1); 
+    border-radius : 5px;
+    border : none;
+    padding-bottom : 10px;
+    padding : 4px 15px; 
+    display : block;
+    width : fit-content;
+    margin : 12px auto;    
+
+}
+#les-formations a{ 
+    width : 100px;
+    font-family : 'Montserrat', sans-serif;
+    font-weight : 60;
+    font-size : 15px;
+    line-height : 1px;
+    letter-spacing : -0.05px;
+    text-align : center;
+    text-decoration : none;
+    color : rgba(255, 255, 255, 1);
+     
+}
+.banner {
+    background-image: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%), url(IMAGES/bg-header.png);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;   
+}
+
+.banner-content h1 {
+    text-align: center;
+    color: #152237;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 20px;    
+}
+
+.banner-content p {
+    text-align: center;
+    color: #152237;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    font-size: 15px;
+}
+
+
+body {
+  background-color: #fff;  
+  
+}
