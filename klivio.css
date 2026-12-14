@@ -156,27 +156,148 @@ header img {
     font-size: 15px;
 }
 
-.btn-voir-plus-de-formations {
-    display: inline-block;
-    background-color: #111c33;
+.section-formations-populaires {
+    padding: 60px 80px;
+    background-color: #ffffff;
+    color: #162238;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.section-formations-populaires h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 35px;
+
+}
+
+.section-formations-populaires {
+    padding: 60px 80px;
+    background-color: #ffffff;
+    color: #162238;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.section-formations-populaires h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+.grille-cartes {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.carte {
+    flex: 1;
+}
+
+.carte-visuel {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.image-verte {
+    width: 100%;
+    height: 170px;
+    background-color: #36d776;
+}
+
+.badge-prix {
+    position: absolute;
+    bottom: -10px;
+    right: 12px;
+    background-color: #162238;
     color: #ffffff;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    padding: 5px 12px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+.prix-actuel {
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.prix-barre {
     font-size: 10px;
-    font-weight: 400;
-    text-decoration: none;
-    padding: 6px 15px;
-    border-radius: 6px;
-    border: none;
-    cursor: pointer;
+    opacity: 0.7;
+}
+
+.carte h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+}
+
+.auteur {
+    font-size: 12px;
+    color: #666666;
+    margin: 0 0 6px 0;
+}
+
+.etoiles {
+    margin-bottom: 8px;
+}
+
+.etoiles img {
+    height: 15px;
+    display: block;
+}
+
+.description {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #4a4a4a;
+    margin: 0;
+}
+
+.conteneur-btn-voir-plus {
     text-align: center;
+    margin-top: 45px;
+}
+
+.btn-voir-plus {
+    display: inline-block;
+    background-color: #162238;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 12px 28px;
+    border-radius: 6px;
     transition: background-color 0.2s ease, transform 0.1s ease;
 }
- 
 
-.btn-voir-plus-de-formations:hover {
-  background-color: #1c2d52;
+.btn-voir-plus:hover {
+    background-color: #243659;
 }
-body {
-  background-color: #fff;  
-  
+
+.btn-voir-plus:active {
+    transform: scale(0.98);
+}
+
+/* Styles pour la variante sombre si vous avez une 2ème section */
+.section-sombre {
+    background-color: #162238;
+    color: #ffffff;
+}
+
+.section-sombre .badge-prix {
+    background-color: #ffffff;
+    color: #162238;
+}
+
+.section-sombre .auteur,
+.section-sombre .description {
+    color: #d1d5db;
+}
+
+.section-sombre .btn-voir-plus {
+    background-color: #ffffff;
+    color: #162238;
 }
