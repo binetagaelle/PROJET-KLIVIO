@@ -156,8 +156,26 @@ header img {
     font-size: 15px;
 }
 
+.btn-voir-plus-de-formations {
+    display: inline-block;
+    background-color: #111c33;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    text-decoration: none;
+    padding: 6px 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+ 
 
-
+.btn-voir-plus-de-formations:hover {
+  background-color: #1c2d52;
+}
 body {
   background-color: #fff;  
   
