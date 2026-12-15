@@ -302,3 +302,7 @@ header img {
     color: #162238;
 }
 
+.section-sombre .btn-voir-plus:hover {
+    background-color: #e5e7eb;
+}
+
