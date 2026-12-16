@@ -95,10 +95,13 @@ header img {
 #btn-connexion {
     height :30px;
     background-color : #F5F5F5;
+    color: #162235;
     border-radius : 5px;
     padding-bottom : 5px;
     padding : 5px 20px;
     border : none;
+    font-size: 13px;
+    font-weight: 500;
 
 } 
 
@@ -109,6 +112,9 @@ header img {
    padding-bottom : 5px;
    padding : 5px 20px;
    border : none;
+   font-size: 13px;
+   font-weight: 500;
+   margin-left: 16px;
 } 
  
 #btn-ensavoirplus {
@@ -437,3 +443,366 @@ header img {
     margin-top: 2px;
     flex-shrink: 0;
 }
+
+.section-creez {
+    background-color: #44DD8A;
+    padding: 75px 20px;
+}
+
+.conteneur-creez {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.creez-image {
+    flex: 1;
+}
+
+.creez-image img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.creez-texte {
+    flex: 1;
+}
+
+.creez-texte h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: #152238;
+    line-height: 1.25;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.liste-creez {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.liste-creez li {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 18px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #152238;
+    line-height: 1.5;
+}
+
+.icone-creez {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.section-apropos {
+    display: flex;
+    width: 100%;
+    min-height: 450px;
+}
+
+.apropos-texte {
+    flex: 1;
+    background-color: #f4f5f7;
+    display: flex;
+    align-items: center;    
+    justify-content: center;
+    padding: 60px 40px;
+}
+
+.apropos-contenu {
+    max-width: 480px;
+}
+
+.apropos-contenu h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: #152238;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.apropos-contenu p {
+    font-size: 13px;
+    line-height: 1.65;
+    color: #2d3748;
+    margin-bottom: 18px;
+}
+
+.apropos-contenu p:last-child {
+    margin-bottom: 0;
+}
+
+.apropos-logo {
+    flex: 1;
+    background-color: #162238;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+}
+
+.apropos-logo img {
+   width: 280px;
+   max-width: 80%;
+   height: auto;
+}
+
+.section-contact {
+    background-color: #ffffff;
+    padding-top: 70px;
+}
+
+.conteneur-contact {
+    max-width: 950px;
+    margin: 0 auto 70px auto;
+    padding: 0 20px;
+}
+
+.conteneur-contact h2 {
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: #152238;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.trait-titre {
+    width: 220px;
+    height: 1px;
+    background-color: #44DD8A;
+    margin: 0 auto 45px auto;
+}
+
+.formulaire-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.ligne-inputs {
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.formulaire-contact input,
+.formulaire-contact textarea {
+    width: 100%;
+    background-color: #152238; 
+    color: #ffffff;
+    border: none;
+    padding: 14px 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+.formulaire-contact input::placeholder,
+.formulaire-contact textarea::placeholder {
+    color: #cbd5e1;
+}    
+
+.formulaire-contact textarea {
+   resize: vertical;
+    min-height: 160px;
+}
+
+.btn-envoyer {
+    display: block;
+    margin: 10px auto 0 auto;
+    background-color: #44DD8A;
+    color: #152238;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    border: none;
+    border-radius: 6px;
+    width: 260px;
+    height: 40px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease
+}
+
+.btn-envoyer:hover {
+    opacity: 0.9;
+    background-color: #36c778;
+}
+
+.barre-degrade {
+    width: 100%;
+    height: 14px;
+    background: linear-gradient(90deg, #44DD8A 0%, #15B7E2 100%);
+}
+
+.btn-envoyer:active {
+    transform: scale(0.98);
+}
+
+.conteneur-btn-envoyer {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.footer-klivio {
+    background-color: #152238;
+    color: #ffffff;
+    padding: 50px 8%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.conteneur-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-haut {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.footer-haut img {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+.footer-liens-groupe {
+    display: flex;
+    gap: 55px;
+}
+
+.footer-colonne h4 {
+    font-size: 13px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.footer-colonne ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-colonne ul li {
+    margin-bottom: 6px;
+    font-size: 12px;
+    color: #e2e8f0;
+}
+
+.footer-colonne ul li a {
+    color: #e2e8f0;
+    text-decoration: none;
+}
+
+.footer-colonne ul li a:hover {
+    color: #44DD8A;
+}
+
+.liste-coordonnees li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.icone-footer {
+    width: 13px;
+    height: 13px;
+    margin-top: 2px;
+}
+
+.footer-boutons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-footer-connexion,
+.btn-footer-inscription {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 115px;
+    height: 34px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #152238;
+    transition: opacity 0.2s ease;
+}
+
+.btn-footer-connexion {
+    background-color: #ffffff;
+}
+
+.btn-footer-inscription {
+    background: linear-gradient(to right, #44DD8A, #15B7E2);
+}
+
+.btn-footer-connexion:hover,
+.btn-footer-inscription:hover {
+    opacity: 0.9;
+}
+
+.ligne-footer {
+    border: none;
+    height: 1px;
+    background-color: #44DD8A;
+    margin: 45px 0 30px 0;
+}
+
+.footer-bas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #e2e8f0;
+    margin: 0;
+}
+
+.reseaux-sociaux {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.reseaux-sociaux span {
+    font-size: 12px;
+    color: #e2e8f0;
+    margin-right: 5px;
+}
+
+.reseaux-sociaux a img {
+    width: 22px;
+    height: 22px;
+    display: block;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+}
+
+.reseaux-sociaux a:hover img {
+    transform: scale(1.1);
+}    
