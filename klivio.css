@@ -35,6 +35,7 @@ header img {
     height : 50px;
     object-fit : contain;
 }
+
 .search-bar{
     flex: 1;
     max-width: 400px;
@@ -106,29 +107,56 @@ header img {
 }
 
 #btn-connexion {
-    height :30px;
     background-color : #F5F5F5;
     color: #162235;
     border-radius : 5px;
-    padding-bottom : 5px;
-    padding : 5px 20px;
+    padding : 8px 20px;
     border : none;
     font-size: 13px;
     font-weight: 500;
-} 
+    white-space: nowrap;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color, 0.2s ease;   
+}
+
+#btn-connexion:hover {
+   background-color: #ffffff; 
+}
+
+
 
 #btn-inscription {
-   height : 30px;
    background-image: linear-gradient(to right, #44DD8A, #15B7E2); 
+   color: ; #162235;
    border-radius : 5px;
    padding-bottom : 5px;
-   padding : 5px 20px;
+   padding : 8px 20px;
    border : none;
    font-size: 13px;
    font-weight: 500;
-   margin-left: 16px;
+   white-space: nowrap;
+   cursor: pointer;
+   transition: transform 0.2 ease, box-shadow 0.2s ease, opacity 0.2s ease;
+
 } 
+
+#btn-inscription:hover {
+    opacity: 0.92
+}
+
+#btn-connexion:hover,
+#btn-inscription:hover {
+    transform: transparentY(-2px);
+    box-shadow: 0 4px 12px rgba(68, 221, 138, 0.35);
+}
  
+.header-boutons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+
 #btn-ensavoirplus {
     background-color: #ffffff;
     color: #152237;
@@ -826,6 +854,6 @@ header img {
 }    
 
 @media screen and (max-width: 1200px) {
-    
+    .navbar {}
     
 }
