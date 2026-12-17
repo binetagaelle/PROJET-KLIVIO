@@ -354,12 +354,13 @@ header img {
 
 .section-avis h2 {
     text-align: center;
-    font-size: 32px;
+    font-size: 22px;
     font-weight: 900;
     letter-spacing: -0.5px;
     text-transform: uppercase;
     color: #152238;
     margin-bottom: 50px;
+    white-space: nowrap;
 }
 
 .grille-avis {
@@ -792,14 +793,12 @@ header img {
 }
 
 
-@media screen and (max-width: 1200px) {
-    
-    header {
-        padding: 15px 20px;
-    }
 
-    .search-box {
-        width: 240px;
+@media screen and (max-width: 1200px) {
+   
+    header {
+        padding: 15px 25px;
+        justify-content: space-between;
     }
 
     #les-formations,
@@ -812,32 +811,84 @@ header img {
         display: flex;
     }
 
-    
+    /* 2. Bannière */
     .banner {
         height: auto;
-        padding: 60px 20px;
+        padding: 70px 20px;
     }
 
     .banner-content h1 {
-        font-size: 26px;
+        font-size: 30px;
+        line-height: 1.2;
     }
 
     .banner-content p {
         font-size: 15px;
+        line-height: 1.4;
     }
 
+    
     .section-formations-populaires {
-        padding: 40px 20px;
+        padding: 45px 45px;
     }
 
     .section-formations-populaires h2 {
         text-align: center;
+        font-size: 24px;
+        line-height: 1.25;
+        max-width: 240px;
+        margin: 0 auto 30px auto;
+    }
+
+    .grille-cartes {
+        grid-template-columns: 1fr;
+        max-width: 270px;
+        margin: 0 auto;
+        gap: 30px;
+    }
+
+    .image-verte {
+        height: 145px;
+    }
+
+    .badge-prix {
+        bottom: -9px;
+        right: 10px;
+        padding: 4px 10px;
+    }
+
+    .prix-actuel {
+        font-size: 12px;
+    }
+
+    .prix-barre {
+        font-size: 9px;
+    }
+
+    .carte h3 {
+        font-size: 16px;
+        margin-bottom: 4px;
+    }
+
+    .auteur,
+    .description {
+        font-size: 11px;
+    }
+
+    .conteneur-btn-voir-plus {
+        margin-top: 35px;
+    }
+
+    .btn-voir-plus {
+        padding: 11px 24px;
+        font-size: 12px;
     }
 
     
     .grille-avis {
         flex-direction: column;
         gap: 35px;
+
     }
 
     .carte-avis {
@@ -845,15 +896,23 @@ header img {
         flex-direction: column;
         align-items: center;
         text-align: center;
+        
     }
 
-   
+    
+    .section-avantages {
+        padding: 50px 25px;
+    }
+
     .conteneur-avantages {
         flex-direction: column;
+        gap: 30px;
     }
 
     .colonne-texte h2 {
         text-align: center;
+        font-size: 26px;
+        line-height: 1.25;
     }
 
     
@@ -887,13 +946,51 @@ header img {
         order: 2;
         width: 100%;
     }
-    
+
     .liste-creez {
         order: 3;
     }
 
+   
+    .section-apropos {
+        flex-direction: column;
+    }
+
+    
+    .apropos-texte,
+    .apropos-logo {
+        width: 100%;
+        padding: 110px 40px; 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .apropos-logo img {
+        width: 190px;       
+        max-width: 60%;
+        height: auto;
+    }
+
+
+    .apropos-contenu h2 {
+        text-align: center;
+        font-size: 26px;
+    }
+
+    
+    .section-contact {
+        padding-top: 50px;
+    }
+
     .conteneur-contact {
         padding: 0 25px;
+    }
+
+    .conteneur-contact h2 {
+        font-size: 22px;
+        white-space: nowrap;
+        margin-bottom: 30px;
     }
 
     .trait-titre {
@@ -924,54 +1021,12 @@ header img {
         width: 100%;
         height: 46px;
         font-size: 14px;
-    }
-
-    .ligne-footer,
-    .footer-bas,
-    .footer-boutons {
-        display: none;
-    }
-
-  
-    .section-apropos {
-        flex-direction: column;
-    }
-
-    .apropos-texte,
-    .apropos-logo {
-        padding: 45px 20px;
-    }
-
-    .apropos-contenu h2 {
-        text-align: center;
+        padding: 0;
     }
 
     
-    .section-contact {
-        padding-top: 50px;
-    }
-
-    .trait-titre {
-        display: none;
-    }
-
-    .ligne-inputs {
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .btn-envoyer {
-        background: none;
-        background-color: #44DD8A;
-        color: #152238;
-        width: 100%;
-        height: 46px;
-        font-size: 14px;
-    }
-
-
     .footer-klivio {
-        padding: 45px 20px 40px 20px;
+        padding: 45px 25px 40px 25px;
     }
 
     .conteneur-footer {
@@ -993,14 +1048,9 @@ header img {
     }
 
     .ligne-footer,
-    .footer-bas {
+    .footer-bas,
+    .footer-boutons {
         display: none;
     }
-
-    .footer-boutons {
-        width: 100%;
-        align-items: center;
-    }
-
-    
 }
+
