@@ -42,15 +42,15 @@ header {
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-    padding: 10px 20px;  
+    padding: 15px 40px;  
     background-color: #162238;
     white-space: nowrap;
 }   
 
 header img {
     display: block;
-    width: 75px;
-    height: 38px;
+    width: 100px;
+    height: 50px;
     object-fit: contain;
 }
 
@@ -60,7 +60,9 @@ header img {
     margin: 0;
 }
 
-#les-formations a { 
+#les-formations a 
+#les-formations a:link,
+#les-formations a:visited { 
     font-family: 'Montserrat', sans-serif;
     font-weight: 500;
     font-size: 15px;
@@ -70,7 +72,9 @@ header img {
 }
 
 .search-box {
-    width: 380px; 
+    flex: 1;
+    max-width: 380px; 
+    min-width: 180px;
 }
 
 .search-bar {
@@ -123,11 +127,11 @@ header img {
 #btn-inscription,
 #btn-ensavoirplus {
     font-family: 'Montserrat', sans-serif;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 500;
     border: none;
     border-radius: 5px;
-    padding: 8px 18px;
+    padding: 10px 22px;
     white-space: nowrap;
     cursor: pointer;
     display: inline-block;
@@ -185,7 +189,7 @@ header img {
     background-image: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%), url(IMAGES/newbg-header.webp);
     background-size: cover;
     background-position: center;
-    height: 400px;
+    height: 450px;
     display: flex;
     align-items: center;
     justify-content: center;   
@@ -198,37 +202,36 @@ header img {
 
 .banner-content h1 {
     color: #152237;
-    font-weight: 700;
-    font-size: 19px;  
+    font-weight: 900;
+    font-size: 38px;  
     line-height: 1.25; 
-    max-width: 250px;
+    max-width: none;
     text-transform: uppercase;
     letter-spacing: -0.5px;
-    margin: 0 auto 10px auto;
-    margin-bottom: 12px; 
+    margin: 0 0 12px 0;  
 }
 
 .banner-content p {
     color: #152237;
     font-weight: 400;
-    font-size: 11px;
+    font-size: 16px;
     line-height: 1.35;
-    max-width: 220px;
+    max-width: none;
     text-transform: uppercase;
-    margin: 0 auto 18px auto;
-    margin-bottom: 25px;
+    margin: 0 0 25px 0;
+    
 }
 
 
-.section-formations-populaires {
+.section-formations {
     padding: 60px 80px;
     background-color: #ffffff;
     color: #162238;
 }
 
-.section-formations-populaires h2 {
-    font-size: 15px;
-    font-weight: 700;
+.section-formations h2 {
+    font-size: 26px;
+    font-weight: 800;
     margin-bottom: 35px;
 }
 
@@ -327,6 +330,7 @@ header img {
     transform: scale(0.98);
 }
 
+
 .section-sombre {
     background-color: #162238;
     color: #ffffff;
@@ -360,13 +364,12 @@ header img {
 
 .section-avis h2 {
     text-align: center;
-    font-size: 22px;
+    font-size: 32px;
     font-weight: 900;
-    letter-spacing: -0.5px;
+    letter-spacing: -0.2px;
     text-transform: uppercase;
     color: #152238;
     margin-bottom: 50px;
-    white-space: nowrap;
 }
 
 .grille-avis {
@@ -624,17 +627,6 @@ header img {
     flex: 1;
 }
 
-.ligne-inputs input,
-.formulaire-contact textarea {
-    width: 100%;
-    background-color: #162238;
-    color: #ffffff;
-    border: none;
-    border-radius: 5px;
-    padding: 15px 18px;
-    font-family: 'Montserrat', sans-serif;
-    font-size: 14px;
-}
 
 .ligne-inputs input::placeholder,
 .formulaire-contact textarea::placeholder {
@@ -655,18 +647,19 @@ header img {
 }
 
 .btn-envoyer {
-    background-image: linear-gradient(to right, #44DD8A, #15B7E2);
+    background-color: #44DD8A;
     color: #162238;
     font-family: 'Montserrat', sans-serif;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 400;
-    height: 38px;
     border: none;
-    border-radius: 4px;
-    padding: 14px 70px;
+    border-radius: 5px;
+    width: 260px;
+    height: 42px;
     cursor: pointer;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
 }
+
 
 .btn-envoyer:hover {
     transform: translateY(-2px);
@@ -813,9 +806,15 @@ header img {
 @media screen and (max-width: 1200px) {
    
     header {
-        padding: 15px 25px;
+        padding: 12px 20px;
         justify-content: space-between;
     }
+
+    header img {
+        width: 80px;
+        height: 40px;
+    }
+
 
     #les-formations,
     .search-box,
@@ -825,37 +824,46 @@ header img {
 
     .menu-burger {
         display: flex;
+        width: 24px;
+        height: 16px;
     }
 
     
     .banner {
         height: auto;
-        padding: 70px 20px;
+        padding: 45px 15px;
     }
 
     .banner-content h1 {
-        font-size: 30px;
-        line-height: 1.2;
+        font-size: 20px;
+        line-height: 1.25;
+        max-width: 250px;
+        margin: 0 auto 12px auto;
     }
 
     .banner-content p {
-        font-size: 15px;
-        line-height: 1.35;
-        max-width : 280px;
-        margin: 0 auto 18ox auto;
+        font-size: 11px;
+        line-height: 1.4;
+        max-width : 260px;
+        margin: 0 auto 20px auto;
     }
 
-    
+    #btn-ensavoirplus {
+        font-size: 12px;
+        padding: 8px 18px;
+    }
+
     .section-formations {
         padding: 35px 25px;
     }
 
+    .section-formation h2,
     .section-formations-populaires h2 {
         text-align: center;
         font-size : 20px;
         line-height: 1.25;
-        max-width: 240px;
-        margin: 0 auto 30px auto;
+        max-width: 210px;
+        margin: 0 auto 25px auto;
         text-align: center;
     }
 
@@ -904,6 +912,18 @@ header img {
     }
 
     
+    .section-avis h2,
+    .colonne-texte h2,
+    .creez-texte h2,
+    .apropos-contenu h2,
+    .conteneur-contact h2 {
+        font-size: 19px;
+        line-height: 1.25;
+        text-align: center;
+        white-space: normal;
+        margin-bottom: 25px;
+    }
+
     .grille-avis {
         flex-direction: column;
         gap: 35px;
@@ -1026,6 +1046,17 @@ header img {
         gap: 16px;
     }
 
+    .ligne-inputs input,
+.formulaire-contact textarea {
+    width: 100%;
+    background-color: #162238;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 15px 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+}
     .champ-groupe {
         width: 100%;
     }
@@ -1038,15 +1069,10 @@ header img {
         background: none;
         background-color: #44DD8A;
         color: #162238;
-        font-family: 'Montserrat' , sans-serif;
+        width: 100%;
+        height: 46px;
         font-size: 14px;
-        font-weight: 600;
-        border: none;
-        border-radius: 5px;
-        width: 260px;
-        height: 42px;
-        cursor: pointer;
-        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+        padding: 0;
     }
 
     
