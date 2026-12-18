@@ -550,6 +550,7 @@ header img {
 }
 
 .apropos-contenu h2 {
+    font-family: 'Montserrat' , sans-serif;
     font-size: 28px;
     font-weight: 900;
     color: #152238;
@@ -597,16 +598,18 @@ header img {
 
 .conteneur-contact h2 {
     text-align: center;
+    font-family: 'Montserrat', sans-serif;
     font-size: 28px;
     font-weight: 900;
+    -webkit-text-stroke: 0.6px #152238;
     color: #152238;
     text-transform: uppercase;
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 .trait-titre {
-    width: 180px;
-    height: 3px;
+    width: 220px;
+    height: 1px;
     background-image: linear-gradient(to right, #44DD8A, #15B7E2);
     margin: 0 auto 45px auto;
 }
@@ -614,35 +617,44 @@ header img {
 .formulaire-contact {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 28px;
 }
 
 .ligne-inputs {
     display: flex;
     justify-content: space-between;
-    gap: 20px;
+    gap: 80px;
 }
 
 .champ-groupe {
     flex: 1;
 }
 
-
-.ligne-inputs input::placeholder,
-.formulaire-contact textarea::placeholder {
-    color: #cbd5e1;
-    border-radius: 0;
-    padding: 12px 14px;
-    font-size: 12px;
+.formulaire-contact input,
+.formulaire-contact textarea {
+    width: 100%;
+    background-color: #152238;
+    color: #ffffff;
+    border: none;
+    border-radius: 0; 
+    padding: 14px 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
 }
 
+.formulaire-contact input::placeholder,
+.formulaire-contact textarea::placeholder {
+    color: #cbd5e1;
+}
 
 .formulaire-contact textarea {
     resize: vertical;
+    min-height: 170px;
 }
 
 .conteneur-btn-envoyer {
-    text-align: center;
+    display: flex;
+    justify-content: center;
     margin-top: 10px;
 }
 
@@ -808,6 +820,7 @@ header img {
     header {
         padding: 12px 20px;
         justify-content: space-between;
+        font-size: 500px;
     }
 
     header img {
@@ -830,26 +843,25 @@ header img {
 
     
     .banner {
-        height: auto;
-        padding: 45px 15px;
+        padding: 40px 15px;
     }
 
     .banner-content h1 {
         font-size: 20px;
         line-height: 1.25;
-        max-width: 250px;
+        max-width: 220px;
         margin: 0 auto 12px auto;
     }
 
     .banner-content p {
         font-size: 11px;
-        line-height: 1.4;
-        max-width : 260px;
-        margin: 0 auto 20px auto;
+        line-height: 1.35;
+        max-width : 210px;
+        margin: 0 auto 18px auto;
     }
 
     #btn-ensavoirplus {
-        font-size: 12px;
+        font-size: 11px;
         padding: 8px 18px;
     }
 
@@ -857,25 +869,30 @@ header img {
         padding: 35px 25px;
     }
 
-    .section-formation h2,
-    .section-formations-populaires h2 {
-        text-align: center;
-        font-size : 20px;
-        line-height: 1.25;
+    
+    .section-formations h2 {
+        display: block;
+        width: 100%;
         max-width: 210px;
         margin: 0 auto 25px auto;
         text-align: center;
+        font-size : 20px;
+        line-height: 1.25;
+
     }
 
     .grille-cartes {
+        display: grid;
         grid-template-columns: 1fr;
         max-width: 270px;
         margin: 0 auto;
-        gap: 30px;
+        gap: 35px;
     }
 
     .image-verte {
-        height: 145px;
+        width: 100%;
+        height: 200px;
+        aspect-ratio: 1 / 1;
     }
 
     .badge-prix {
@@ -996,10 +1013,13 @@ header img {
     }
 
     
-    .apropos-texte,
+    .apropos-texte {
+        padding: 35px 25px 45px 25px;
+    }
+
     .apropos-logo {
         width: 100%;
-        padding: 110px 40px; 
+        padding: 80px 40px; 
         display: flex;
         align-items: center;
         justify-content: center;
@@ -1014,10 +1034,20 @@ header img {
 
     .apropos-contenu h2 {
         text-align: center;
-        font-size: 26px;
+        font-size: 20px;
+        line-height: 1.25;
+        max-width: 200px;
+        margin: 0 auto 20px auto;
+        -webkit-text-stroke: 0;
     }
 
-    
+    .apropos-contenu p {
+        font-size: 12px;
+        line-height: 1.55;
+        margin-bottom: 14px;
+    }
+
+    .
     .section-contact {
         padding-top: 50px;
     }
