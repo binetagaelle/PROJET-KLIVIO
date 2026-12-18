@@ -616,7 +616,12 @@ header img {
 
 .ligne-inputs {
     display: flex;
+    justify-content: space-between;
     gap: 20px;
+}
+
+.champ-groupe {
+    flex: 1;
 }
 
 .ligne-inputs input,
@@ -638,6 +643,7 @@ header img {
     padding: 12px 14px;
     font-size: 12px;
 }
+
 
 .formulaire-contact textarea {
     resize: vertical;
@@ -821,7 +827,7 @@ header img {
         display: flex;
     }
 
-    /* 2. Bannière */
+    
     .banner {
         height: auto;
         padding: 70px 20px;
@@ -834,11 +840,13 @@ header img {
 
     .banner-content p {
         font-size: 15px;
-        line-height: 1.4;
+        line-height: 1.35;
+        max-width : 280px;
+        margin: 0 auto 18ox auto;
     }
 
     
-    .section-formations-populaires {
+    .section-formations {
         padding: 35px 25px;
     }
 
@@ -1029,11 +1037,16 @@ header img {
     .btn-envoyer {
         background: none;
         background-color: #44DD8A;
-        color: #152238;
-        width: 100%;
-        height: 46px;
+        color: #162238;
+        font-family: 'Montserrat' , sans-serif;
         font-size: 14px;
-        padding: 0;
+        font-weight: 600;
+        border: none;
+        border-radius: 5px;
+        width: 260px;
+        height: 42px;
+        cursor: pointer;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
     }
 
     
