@@ -356,18 +356,29 @@ header img {
     padding: 75px 20px;
 }
 
-.conteneur-avantages,
 .conteneur-creez {
-    max-width: none; /* Retire le blocage à 1320px sur grand écran */
-    width: 92%;      /* Laisse toujours 4% de marge à gauche et 4% à droite */
+    max-width: none;
+    width: 92%;
     margin: 0 auto;
     display: flex;
     align-items: center;
     gap: 60px;
 }
 
+.conteneur-avantages {
+    max-width: none;
+    width: 92%;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start; /* Aligne le bloc texte en haut de l'image au lieu du milieu */
+    gap: 60px;
+}
 
-.colonne-texte,
+.colonne-texte {
+   width: 45%;
+   padding-top: 10px; 
+}
+
 .creez-texte {
     width: 45%;
 }
@@ -578,8 +589,9 @@ header img {
 }
 
 .footer-haut img {
-    width: 160px;
     display: block;
+    width: 50%;
+    margin: 0 auto 10px auto;
 }
 
 .footer-liens-groupe {
