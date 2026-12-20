@@ -711,7 +711,7 @@ header img {
     }
 
     .banner-content p {
-        font: size 20px;
+        font-size:  20px;
         font-weight: 500;     
         line-height: 1.4;
         max-width: 290px; 
@@ -775,7 +775,7 @@ header img {
     .conteneur-avantages {
         gap: 30px;
     }
-    
+
     .colonne-texte h2 {
         text-align: center;
         font-size: 25px;
@@ -783,7 +783,7 @@ header img {
         max-width: 280px;
         margin: 0 auto 25px auto;
     }
-}
+
     .section-creez { 
     padding: 35px 25px;
 }
@@ -888,7 +888,7 @@ header img {
     }
 
     .footer-haut img {
-        width: 50%
+        width: 50%;
         margin-bottom: 10px;
     }
 
