@@ -358,8 +358,8 @@ header img {
 
 .conteneur-avantages,
 .conteneur-creez {
-    max-width: 1320px;
-    width: 92%;
+    max-width: none; /* Retire le blocage à 1320px sur grand écran */
+    width: 92%;      /* Laisse toujours 4% de marge à gauche et 4% à droite */
     margin: 0 auto;
     display: flex;
     align-items: center;
@@ -765,6 +765,25 @@ header img {
         text-align: left;
     }
 
+    .colonne-texte,
+    .colonne-image,
+    .creez-texte,
+    .creez-image {
+        width: 100%;
+    }
+
+    .conteneur-avantages {
+        gap: 30px;
+    }
+    
+    .colonne-texte h2 {
+        text-align: center;
+        font-size: 25px;
+        line-height: 1.5;
+        max-width: 280px;
+        margin: 0 auto 25px auto;
+    }
+}
     .section-creez { 
     padding: 35px 25px;
 }
